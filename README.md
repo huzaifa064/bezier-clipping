@@ -19,7 +19,7 @@ The graphical interface allows users to enter polynomial expressions, specify se
 
 ![Polynomial Root Finder Application](application.png)
 
-*The screenshot file `application.png` must be placed in the same directory as this README file.*
+*The screenshot file `application.png` is located in the root directory of this repository.*
 
 ## 3. Features
 
