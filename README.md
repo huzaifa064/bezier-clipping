@@ -17,9 +17,9 @@ The graphical interface allows users to enter polynomial expressions, specify se
 
 ## 2. Application Screenshot
 
-![Polynomial Root Finder Application](application.png)
+![Polynomial Root Finder Application](application.jpeg)
 
-*The screenshot file `application.png` is located in the root directory of this repository.*
+*The screenshot file `application.jpeg` is located in the root directory of this repository.*
 
 ## 3. Features
 
